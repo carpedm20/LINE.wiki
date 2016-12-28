@@ -1,1 +1,1 @@
-سلام خوش اومدی
+Welcome to the wiki
